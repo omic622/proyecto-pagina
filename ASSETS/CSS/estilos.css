@@ -1,0 +1,68 @@
+
+body {
+    background-color:rgb(178, 245, 247);
+    margin: 0;
+    padding: 20px;
+    }
+    .centrar {
+    text-align: center;
+    }
+    h1, h2, h3 {
+        color: rgb(250, 47, 233);
+    }
+
+    .logo {
+        width: 4px;
+        height: 3px;
+        margin: auto;
+    }
+    .columna {
+
+    border-radius: 10px;
+    width: 200px;
+    color: rgb(7, 170, 159);
+    text-align: center;
+    }
+    .enlinea {
+    display: flex;
+    justify-content: space-around;
+    }
+    * {
+        box-sizing: border-box;
+      }
+      
+      .producto {
+        margin-bottom: 20px;
+      }
+      
+      h2 {
+        margin-top: 20px;
+      }
+
+      .contenedor {
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+      
+      /* Tablet */
+      @media (min-width: 768px) {
+        .contenedor {
+          grid-template-columns: 2fr 1fr;
+          gap: 20px;
+        }
+      }
+      
+      /* Escritorio */
+      @media (min-width: 1024px) {
+        .contenedor {
+          grid-template-columns: 3fr 1fr;
+        }
+      }
+
+      
+
+      #btnArriba {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+      }
